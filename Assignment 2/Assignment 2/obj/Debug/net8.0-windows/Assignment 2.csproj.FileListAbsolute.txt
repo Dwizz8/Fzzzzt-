@@ -1,0 +1,64 @@
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.exe
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.deps.json
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.runtimeconfig.json
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment_2.Form1.resources
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.GenerateResource.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfoInputs.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfo.cs
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.CoreCompileInputs.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\refint\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.genruntimeconfig.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\ref\Assignment 2.dll
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.exe
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.deps.json
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.runtimeconfig.json
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment_2.Form1.resources
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.GenerateResource.cache
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfoInputs.cache
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfo.cs
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.CoreCompileInputs.cache
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\refint\Assignment 2.dll
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.genruntimeconfig.cache
+C:\Users\LukaJ\OneDrive\Uni Work\Year 1\Semester 2\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\ref\Assignment 2.dll
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.exe
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.deps.json
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.runtimeconfig.json
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment_2.Form1.resources
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.GenerateResource.cache
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfoInputs.cache
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfo.cs
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.CoreCompileInputs.cache
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\refint\Assignment 2.dll
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.genruntimeconfig.cache
+C:\Users\LukaJ\Downloads\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\ref\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.exe
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.deps.json
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.runtimeconfig.json
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\bin\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment_2.Form1.resources
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.GenerateResource.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfoInputs.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.AssemblyInfo.cs
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.csproj.CoreCompileInputs.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\refint\Assignment 2.dll
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.pdb
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\Assignment 2.genruntimeconfig.cache
+C:\Users\Luka\OneDrive\Uni Work\Year 1\Semester B\COMPX102\Week 11\Assignment 2\Assignment 2\obj\Debug\net8.0-windows\ref\Assignment 2.dll
